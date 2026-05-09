@@ -1,5 +1,7 @@
 # Funded Startup Tracker
 
+![Sketch-note formula](covers/sketchnote-formula.png)
+
 [![Apify Actor](https://img.shields.io/badge/Apify-Actor-blue)](https://apify.com/george.the.developer/funded-startup-tracker)
 [![Pay Per Event](https://img.shields.io/badge/Pricing-Pay%20Per%20Result-green)](#pricing)
 [![Source](https://img.shields.io/badge/Sources-TechCrunch%20%2B%20SEC%20EDGAR-orange)](#data-sources)
