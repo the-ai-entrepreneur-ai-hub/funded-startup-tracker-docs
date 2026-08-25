@@ -2,7 +2,7 @@
 
 ![Sketch-note formula](covers/sketchnote-formula.png)
 
-[![Apify Actor](https://img.shields.io/badge/Apify-Actor-blue)](https://apify.com/george.the.developer/funded-startup-tracker)
+[![Apify Actor](https://img.shields.io/badge/Apify-Actor-blue)](https://apify.com/george.the.developer/funded-startup-tracker?fpr=bbquoh)
 [![Pay Per Event](https://img.shields.io/badge/Pricing-Pay%20Per%20Result-green)](#pricing)
 [![Source](https://img.shields.io/badge/Sources-TechCrunch%20%2B%20SEC%20EDGAR-orange)](#data-sources)
 
@@ -128,4 +128,4 @@ MIT. Use the data however you like. The actor source itself is closed; this repo
 
 ## Author
 
-Built by [George The Developer](https://apify.com/george.the.developer). Part of a portfolio of standby APIs on Apify Store: Email Validator, WHOIS Lookup, Company Enrichment, Website Intelligence, AI Content Detector, URL Metadata Extractor, ATS Hire-Trigger Intent Scraper, Shopify DTC Brand Discovery.
+Built by [George The Developer](https://apify.com/george.the.developer?fpr=bbquoh). Part of a portfolio of standby APIs on Apify Store: Email Validator, WHOIS Lookup, Company Enrichment, Website Intelligence, AI Content Detector, URL Metadata Extractor, ATS Hire-Trigger Intent Scraper, Shopify DTC Brand Discovery.
